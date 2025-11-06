@@ -71,7 +71,7 @@ function App() {
           </div>
 
           <hr className="w-full my-5 border-gray-300" />
-Name
+
           <div>
             <h2 className="font-bold text-3xl mb-7 text-[#844631] pl-0">
               Instructions
